@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "OWA inline image fix",
+  "version": "1.0",
+  "content_scripts": [
+    {
+      "matches": ["https://*/owa/*"],
+      "js": ["fix.js"],
+      "world": "MAIN",
+      "run_at": "document_idle"
+    }
+  ]
+}
